@@ -1,5 +1,7 @@
 # Zero Budget AI
 
+**[Open the free browser demo](https://git-deoloper.github.io/Zero-Budget-AI/)** — no installation or account needed to browse.
+
 **Find free AI APIs that fit your workload — before you spend anything.**
 
 Zero Budget AI is a standalone, open-source browser tool for developers, students and side projects. Compare documented free tiers, estimate whether your requests fit published limits, and discover explicit free OpenRouter models without providing your API key to this site.
@@ -75,3 +77,8 @@ The browser test uses synthetic fixtures and blocks real requests. Actual live r
 ## Contribute
 
 Report a changed free-tier policy with an official documentation URL, date reviewed, and exact affected account/model restrictions. See [CONTRIBUTING.md](CONTRIBUTING.md). The project is MIT-licensed; it does not redistribute provider models or credentials.
+
+## Related projects
+
+- [AI-Subscriptions-Alternatives](https://github.com/Git-Deoloper/AI-Subscriptions-Alternatives) — Compare free and open-source software for local AI workflows.
+- [endpoint-atlas](https://github.com/Git-Deoloper/endpoint-atlas) — Inspect OpenAPI specifications and prepare requests.
